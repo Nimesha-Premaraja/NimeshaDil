@@ -21,10 +21,9 @@ Experienced DevOps Engineer 5+ years of hands-on experience in software developm
 # Currently Learning
 
 * AI and AI Agentic DevOps Automation
-* AWS Advanced Architecture
 * Advanced Kubernetes Concepts
 * Cloud Security & DevSecOps Automation
-* Platform Engineering Practices
+* Platform Engineering
 
 ---
 
