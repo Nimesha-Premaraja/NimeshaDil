@@ -1,34 +1,31 @@
-# Hi there 👋 I'm Nimesha Premaraja
+# Nimesha Premaraja
 
-**DevOps | Site Reliability Engineering | Platform Engineering**
+**Associate Lead DevOps Engineer** | Sri Lanka
 
-Experienced DevOps Engineer 5+ years of hands-on experience in software development and streamlining delivery processes (SDLC), as demonstrated by a successful track record. Specializing in Cloud computing (AWS, GCP), Infrastructure as Code (Terraform), CI/CD, Containerization and Orchestration, Monitoring and Logging, Networking, Database management and scripting empowered with modern AI and AI Agentic capabilities.
+[![Check and deploy site](https://github.com/Nimesha-Premaraja/NimeshaDil/actions/workflows/deploy.yml/badge.svg)](https://github.com/Nimesha-Premaraja/NimeshaDil/actions/workflows/deploy.yml)
 
----
+**Portfolio: [nimesha-premaraja.github.io/NimeshaDil](https://nimesha-premaraja.github.io/NimeshaDil/)**
 
-# Cloud & DevOps Stack
+Designing and automating secure, highly available cloud platforms on AWS and GCP. 6 years of experience in infrastructure as code, GitOps, Kubernetes and secure cloud environments, using AI-assisted tooling to automate operational work. DevOps Engineer of the Year 2024 at Codimite Pvt Ltd.
 
-- **Cloud and Infrastructure:** AWS, GCP, Linux, Kubernetes, Helm, Docker, Terraform, Ansible
-- **Programming and Scripting:** Python, Bash/Shell, PowerShell
-- **Automation and CI/CD:** GitHub Actions, ArgoCD, Jenkins, Yaml
-- **Monitoring:** Grafana, Prometheus, ELK Stack, AWS CloudWatch
-- **Networking:** DNS, DHCP, Firewall, CDN, TCP/IP, HTTP/S
-- **Security:** DevSecOps, IAM, SOC 2, Cloud Security
-- **Other Tools:** Jira, Agile, GitHub, Trivy, MySQL
+## Cloud and DevOps stack
 
----
+- **Cloud and Infrastructure:** AWS, GCP, Terraform, Ansible, Linux, Windows
+- **CI/CD and GitOps:** GitHub Actions, ArgoCD, Crossplane, Jenkins
+- **Containers and Orchestration:** Kubernetes, Docker, Helm, EKS, ECS
+- **Observability:** Prometheus, Grafana, ELK, OpenTelemetry, AWS CloudWatch
+- **Programming and Scripting:** Python, Bash, PowerShell
+- **Networking:** TCP/IP, DNS, VPC, Load Balancing, VPN
+- **Security:** IAM, Secrets Management, RBAC, SOC 2, Trivy
+- **Databases:** MongoDB, Amazon RDS
 
-# Currently Learning
+## Currently learning
 
-* AI and AI Agentic DevOps Automation
-* Advanced Kubernetes Concepts
-* Cloud Security & DevSecOps Automation
-* Platform Engineering
+- AI and agentic DevOps automation
+- Advanced Kubernetes concepts
+- Cloud security and DevSecOps automation
+- Platform engineering
 
----
+## Connect
 
-# Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/nimesha-premaraja-6103a0191)
-
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:nimeshadilshanpm@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nimesha-premaraja) | [Medium](https://medium.com/@pmndilshan) | [Email](mailto:premaraja.nimesha@gmail.com)
