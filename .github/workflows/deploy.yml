@@ -42,6 +42,13 @@ jobs:
             site/index.html
           fail: true
 
+      # Browsers cache CSS and JS for 10 minutes. A new address per commit stops
+      # an updated page from loading with an old stylesheet.
+      - name: Version CSS and JS
+        run: |
+          sed -i -E "s#(css/style\.css|js/main\.js)\"#\1?v=${GITHUB_SHA::8}\"#" site/index.html
+          test "$(grep -c "?v=${GITHUB_SHA::8}\"" site/index.html)" -eq 2
+
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
