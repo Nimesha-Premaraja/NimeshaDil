@@ -29,13 +29,3 @@ Designing and automating secure, highly available cloud platforms on AWS and GCP
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/nimesha-premaraja) | [Medium](https://medium.com/@pmndilshan) | [Email](mailto:premaraja.nimesha@gmail.com)
-
-## About this site
-
-Plain HTML, CSS and JavaScript in [`site/`](site/), with no build step. GitHub Actions validates the HTML, checks the links, then deploys to GitHub Pages.
-
-Preview it locally:
-
-```bash
-python3 -m http.server 8000 --directory site
-```
