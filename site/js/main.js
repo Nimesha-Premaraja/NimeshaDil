@@ -2,7 +2,6 @@
   "use strict";
 
   const root = document.documentElement;
-  const status = document.getElementById("status");
 
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -80,19 +79,5 @@
     window.addEventListener(type, () => {
       if (clicked) { clicked = null; highlight(); }
     }, { passive: true });
-  });
-
-  // Copy credential IDs
-  document.querySelectorAll(".copy").forEach((button) => {
-    let timer;
-    button.addEventListener("click", async () => {
-      let message = "Copied";
-      try { await navigator.clipboard.writeText(button.dataset.copy); }
-      catch { message = "Copy failed"; }
-      button.textContent = message;
-      status.textContent = message === "Copied" ? "Credential ID copied" : message;
-      clearTimeout(timer);
-      timer = setTimeout(() => { button.textContent = "Copy ID"; status.textContent = ""; }, 2000);
-    });
   });
 })();
